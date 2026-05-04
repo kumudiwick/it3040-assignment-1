@@ -7,7 +7,7 @@ This project automates negative test cases for the Chat Sinhala transliteration 
 - `test_automation.py` - runs the Playwright automation and writes actual output and status back to the Excel workbook
 - `Assignment 1 - Test cases.xlsx` - negative test cases and execution results
 - `requirements.txt` - Python dependencies
-- `git_repository_link.txt` - add your public Git repository URL before submission
+- `git_repository_link.txt` - (https://github.com/kumudiwick/it3040-assignment-1)
 
 ## Prerequisites
 
@@ -43,10 +43,4 @@ The script reads inputs and expected outputs from `Assignment 1 - Test cases.xls
 - `Actual output`
 - `Status`
 
-back into the same workbook.
 
-## Notes
-
-- The script is scoped to the chat transliteration UI only.
-- Performance, security, API, and standard Sinhala transliteration testing are outside scope for this assignment.
-- Before submission, replace the placeholder in `git_repository_link.txt` with your public repository URL.
